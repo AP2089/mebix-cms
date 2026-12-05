@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #12161c;
+  --color-moss: #3d5a45;
+  --color-copper: #b87333;
+  --color-mist: #d5d8dc;
+  --color-paper: #f3f1ec;
+  --color-surface: #ffffff;
+  --color-muted: #6b7280;
+  --font-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-moss/20 text-ink;
+  }
+}
